@@ -1,3 +1,4 @@
+
 public class StockManagement {
 
     private ProductManagement productManagement;
@@ -24,6 +25,8 @@ public class StockManagement {
         p.setQuantity(p.getQuantity() + quantity);
 
         System.out.println("Stock increased successfully!");
+        System.out.println("Product: " + p.getName());
+        System.out.println("Available Stock: " + p.getQuantity());
     }
 
     // Decrease stock
@@ -49,6 +52,8 @@ public class StockManagement {
         p.setQuantity(p.getQuantity() - quantity);
 
         System.out.println("Stock decreased successfully!");
+        System.out.println("Product: " + p.getName());
+        System.out.println("Available Stock: " + p.getQuantity());
     }
 
     // Check stock
@@ -61,7 +66,7 @@ public class StockManagement {
             return;
         }
 
-        System.out.println("Available Stock: "
-                           + p.getQuantity());
+        System.out.println("Product: " + p.getName());
+        System.out.println("Available Stock: " + p.getQuantity());
     }
 }
